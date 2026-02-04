@@ -1,2 +1,5 @@
+<<<<<<< HEAD
 Hello 
 rebase 
+=======
+>>>>>>> 0f4cf1b (Revert "Updated file1 in dev branch")
